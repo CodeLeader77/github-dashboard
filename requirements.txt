@@ -1,0 +1,5 @@
+streamlit   # Web app banane ke liye
+pandas      # Data analysis & tables ke liye
+requests    # GitHub API call karne ke liye
+plotly      # Graphs banane ke liye
+numpy       # Maths & predictions ke liye
